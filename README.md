@@ -104,3 +104,4 @@ Shows the Jenkins controller and connected AMD64 and ARM64 agents.
 Shows a successful Jenkins build executed remotely on the ARM64 agent, including architecture verification (`aarch64`).
 
 ![ARM64 Agent Build](screenshots/jenkins-arm64-build.png)
+![ARM64 Agent Build Details](screenshots/jenkins-arm64-build-details.png)
