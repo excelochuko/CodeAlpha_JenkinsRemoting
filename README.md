@@ -72,9 +72,23 @@ The console output for each successful build is available in the `logs/` directo
 - Secrets and credentials must not be committed to GitHub.
 
 **Security limitation:** All containers ran on the same WSL2 host. Container isolation is not equivalent to separate virtual machines or physical machines. This project demonstrates basic isolation practices, not production-grade isolation.
+### Project Structure
 
+```text
+CodeAlpha_JenkinsRemoting/
+├── docker-compose.yml
+├── README.md
+├── logs/
+│   ├── amd64-agent-1.txt
+│   ├── amd64-agent-2.txt
+│   ├── arm64-agent.txt
+│   ├── distribution-test.txt
+│   └── remote-agent-test.txt
+└── screenshots/
+    ├── jenkins-nodes-dashboard.png
+    ├── jenkins-arm64-build.png
+    └── jenkins-arm64-build-details.png
 ### Technologies Used
-
 - Jenkins and Jenkins Remoting
 - Docker and Docker Compose
 - Ubuntu Linux (WSL2)
