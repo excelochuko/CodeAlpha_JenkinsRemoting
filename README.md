@@ -70,6 +70,7 @@ The console output for each successful build is available in the `logs/` directo
 - Inbound agent connections used WebSocket.
 - Node labels controlled job placement.
 - Secrets and credentials must not be committed to GitHub.
+- Jenkins web interface bound to localhost (`127.0.0.1:8080`) to restrict network exposure.
 
 **Security limitation:** All containers ran on the same WSL2 host. Container isolation is not equivalent to separate virtual machines or physical machines. This project demonstrates basic isolation practices, not production-grade isolation.
 ### Project Structure
