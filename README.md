@@ -91,3 +91,16 @@ I also explored container isolation and the importance of protecting Jenkins cre
 ### Author
 
 CodeAlpha DevOps Internship - Project 2
+## Project Screenshots
+
+### Jenkins Nodes Dashboard
+
+Shows the Jenkins controller and connected AMD64 and ARM64 agents.
+
+![Jenkins Nodes Dashboard](screenshots/jenkins-nodes-dashboard.png)
+
+### ARM64 Remote Agent Execution
+
+Shows a successful Jenkins build executed remotely on the ARM64 agent, including architecture verification (`aarch64`).
+
+![ARM64 Agent Build](screenshots/jenkins-arm64-build.png)
